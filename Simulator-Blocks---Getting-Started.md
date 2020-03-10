@@ -53,15 +53,15 @@ The number of harmonics defines the number of sinusoidal waves to use to approxi
 TODO Screenshot
 
 ### Step #5 - Use Process Control 
-Due to their nature, the blocks we used until now, generate repeatable signals.
+Due to their nature, the blocks we used until now, generate repeatable signals. The idea of the **Process Control** block (Flow Manipulation) is to switch between different behaviors of the same model. The **Process Control** block has five parameters to control the duration of up to five steps in a process. 
 
-### Step #6 - Additional Blocks
+TODO Screenshot
 
-Simulator Blocks
-* Approximate Waveform Generator
-* Constant
-* Interval Pulse Generator
-* Process Control
-* Random
-* Wave Form Generator
+Five Boolean outputs correspond to the parameters and the currently active step is "true" and all others are "false". This can be used together with for example the **Gate** block to control which part of the model should produce output:
+
+TODO Screenshot
+
+The result is a model of which the output is alternating between an approximate square wave and the constant value of 2.
+
+TODO Screenshot
 
