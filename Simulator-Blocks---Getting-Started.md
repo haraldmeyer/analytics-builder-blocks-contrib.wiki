@@ -10,6 +10,7 @@ Download the release:
 https://github.com/haraldmeyer/analytics-builder-blocks-contrib/releases/download/v1.0/analytics-builder-simulator-blocks.zip
 
 Run analytics_builder:
+
 `analytics_builder.cmd build extension --input analytics-builder-simulator-blocks.zip --cumulocity_url <url> --username <username> --password <password>  --restart`
 
 ## Build you own simulator
