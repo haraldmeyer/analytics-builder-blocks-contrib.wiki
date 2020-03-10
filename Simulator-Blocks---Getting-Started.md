@@ -44,8 +44,16 @@ Save and activate the model and you should get a sine wave with random noise:
 TODO Screenshot
 
 ### Step #4 - Approximate Waveform
+Another way of generating a more interesting signal is the **Approximate Waveform Generator" block. Like the **Waveform Generator** it supports a number of waves as the basic signal (triangle, square, sawtooth) but instead of generating their theoretical form it approximates them using the harmonics of multiple sinusoidal waves. In your model replace the logic with the **Waveform Generator**, the **Random** block and the combination of the two by the **Approximate Waveform Generator**:
+
+TODO Screenshot
+
+The number of harmonics defines the number of sinusoidal waves to use to approximate the signal. The higher the value the closer the wave is to its theoretical form. Activate the model and check the signal in Device Management:
+
+TODO Screenshot
 
 ### Step #5 - Use Process Control 
+Due to their nature, the blocks we used until now, generate repeatable signals.
 
 ### Step #6 - Additional Blocks
 
