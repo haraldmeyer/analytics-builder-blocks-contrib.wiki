@@ -21,7 +21,7 @@ To run a model, Analytics Builder needs to be triggered by a signal. Typically, 
 
 To get started, select the device you want to use as the simulator as input and select the **Interval Pulse Generator** as the block type. This is a block coming with the simulator package that creates a pulse in a user-defined interval:
 
-TODO Screenshot
+![](https://github.com/haraldmeyer/analytics-builder-blocks-contrib/blob/master/screenshots/01IntervalPulseGenerator.jpg)
 
 The interval should be small enough to generate a smooth signal but not too small to cause problems. Intervals between 0.1s and 10s are recommended.
 
